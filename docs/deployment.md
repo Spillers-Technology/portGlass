@@ -105,7 +105,7 @@ verified before anything is attached to a release. The release workflow **refuse
 unsigned binaries**. Until this repository's `release` environment is configured
 (`AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID` secrets; `SIGNING_ENDPOINT`,
 `SIGNING_ACCOUNT`, `SIGNING_PROFILE`, `SIGNING_EXPECTED_SUBJECT` variables, and a federated
-credential trusting `…:environment:release` for this repository), releases fail closed. Run the
+credential trusting `repo:Spillers-Technology@72566642/portGlass@1431771667:environment:release`), releases fail closed. Run the
 **Signing check** workflow after configuring it. Builds from source and CI artifacts are
 unsigned development builds.
 

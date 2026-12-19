@@ -3,7 +3,7 @@
 **Operate one web interface on a remote LAN as if it were on your desk — without a VPN, remote
 desktop, or routing a whole network.**
 
-PortGlass v0.4.0 · Windows, and macOS (Apple silicon) for the technician · relay for Linux · MIT · [Docs site](https://spilloid.github.io/portGlass/)
+PortGlass v0.4.0 · Windows, and macOS (Apple silicon) for the technician · relay for Linux · MIT · [Docs site](https://spillerstech.us/portGlass/)
 
 A technician picks a probe, types `192.168.1.50:80`, and a dedicated, isolated browser window
 opens on the printer's real web interface. Closing the session closes the tunnel and deletes the session's browser profile (with
@@ -61,7 +61,7 @@ Setup takes about ten minutes: [docs/relay.md](docs/relay.md).
 
 ## Quick start
 
-**[Download PortGlass for Windows](https://github.com/spilloid/portGlass/releases/latest)** — one zip with the technician program, the probe, and the optional relay. No installer, no admin rights, no scripts. The Linux relay for a VPS is a separate download on the same page.
+**[Download PortGlass for Windows](https://github.com/Spillers-Technology/portGlass/releases/latest)** — one zip with the technician program, the probe, and the optional relay. No installer, no admin rights, no scripts. The Linux relay for a VPS is a separate download on the same page.
 
 1. **On your PC**, unzip and double-click **`portglass.exe`**. The PortGlass window opens and shows *Add a probe* with your fingerprint.
 2. **On a computer at the remote site**, double-click **`portglass-probe.exe`**. It sets itself up and asks a few questions in its window: paste your fingerprint (who may connect), type the device to allow, like `192.168.1.50` (that allows its http and https ports), and, if you are on another network, the relay to use (Enter skips it). It then prints a one-line **pairing code**. Allow it through Windows Firewall when asked — ideally only for your network.
@@ -161,11 +161,11 @@ Examples of every configuration file: [`examples/`](examples/).
   session Chrome; **on macOS it keeps running** until you close it, because there are no job
   objects to end it.
 - **Deleting the session's browser data is best effort.** If a file stays locked, PortGlass logs a
-  warning but the window still says the data was deleted ([#14](https://github.com/spilloid/portGlass/issues/14)).
+  warning but the window still says the data was deleted ([#14](https://github.com/Spillers-Technology/portGlass/issues/14)).
   **Downloads** (a device's exported config, say) go to your normal Downloads folder and are never
-  deleted ([#16](https://github.com/spilloid/portGlass/issues/16)). If your organization sets
+  deleted ([#16](https://github.com/Spillers-Technology/portGlass/issues/16)). If your organization sets
   Chrome's `UserDataDir` policy, it overrides the fresh profile and the session's data stays in
-  the policy's folder ([#15](https://github.com/spilloid/portGlass/issues/15)).
+  the policy's folder ([#15](https://github.com/Spillers-Technology/portGlass/issues/15)).
 - **No Windows service yet.** The probe runs in a visible console by design.
 - **Signed Windows binaries only.** Windows release builds are Authenticode-signed. The macOS
   controller is not notarized. Every release also carries an Ed25519-signed manifest that the
